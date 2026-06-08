@@ -1,0 +1,12 @@
+今天天气真好，今天我去了公园，公园的风景很美。
+我喜欢编程，编程让我快乐，C语言是我最喜欢的编程语言。
+今天的任务是完成文本单词频率统计系统，这个系统可以统计单词频率，过滤停用词。
+系统支持中英文混合统计，支持自定义停用词，比如“的”“是”“了”等。
+今天今天今天，系统系统系统，统计统计统计。
+Hello world! Hello C language.
+This is a test file for word frequency statistics.
+The word "hello" will appear multiple times, and "test" will also appear.
+This system can count word frequency, remove punctuation, and filter stop words.
+The quick brown fox jumps over the lazy dog.
+The fox is quick, the dog is lazy.
+Hello hello hello, test test test test.
